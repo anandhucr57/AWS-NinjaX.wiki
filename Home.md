@@ -1,0 +1,4 @@
+Welcome to the AWS-NinjaX wiki!
+As a part of the Cloud Engineering team responsible for managing the AWS environment and ensuring adherence to organizational policies, we employ a combination of AWS services to maintain compliance and resource efficiency. Specifically, we utilize AWS CloudWatch in conjunction with AWS Lambda to govern AWS resources in accordance with established policies.
+
+One key aspect of our resource management is the automatic conversion of Amazon Elastic Block Store (EBS) volumes from type GP2 to GP3 when they are created. We achieve this by leveraging Amazon CloudWatch Events to monitor EBS volume creation events and trigger AWS Lambda functions as needed. This project focuses on automating the conversion process, ensuring that newly created EBS volumes of type GP2 are automatically converted to type GP3 to optimize cost and performance.
